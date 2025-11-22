@@ -1,0 +1,41 @@
+
+*{
+    background-color: rgba(255,200,250,0.5);
+}
+
+h1{
+    color: red;
+    font-size: 36px;
+    text-align: center;
+}
+ .box{
+    height:100px;
+    width:100px;
+    border: 1px solid black;
+    font-size: 5em;
+    text-align: center;
+    color: white;
+    border-radius: 50px;
+ }
+ p{
+    background-color: white;
+    padding: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    line-height: 60px;
+ }
+
+/* id selector */
+#box1{
+    background-color: brown;
+}
+#box2{
+    background-color: blue;
+}
+#box3{
+    background-color: orangered;
+
+}
+#box4{
+
+    background-color: olivedrab;
+}
